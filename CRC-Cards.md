@@ -56,3 +56,18 @@
 | Grant/deny follow permissions to other users   |Habit, HabitFollow|
 | View visual indicator of users being followed  |                  |
 | Share a habit event when done as planned        | Habit, HabitEvent, HabitShare|
+
+***
+
+|**Login**                                  |                  |
+| ---------------------------------------------- | ---------------- |
+| **Responsibilities**                           | **Collaborators**|
+| Show login screen                              |                  |
+| Allow a user to login to the system            | User             |
+
+***
+
+|**Register**                                  |                  |
+| ---------------------------------------------- | ---------------- |
+| **Responsibilities**                           | **Collaborators**|
+| Register a new user in the system              |     User         |
