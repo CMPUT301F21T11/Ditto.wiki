@@ -71,3 +71,10 @@
 | ---------------------------------------------- | ---------------- |
 | **Responsibilities**                           | **Collaborators**|
 | Register a new user in the system              |     User         |
+
+***
+
+|**DueToday**                                  |                  |
+| ---------------------------------------------- | ---------------- |
+| **Responsibilities**                           | **Collaborators**|
+| Show the list of habit due today              |     User         |
