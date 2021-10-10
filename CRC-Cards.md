@@ -1,0 +1,58 @@
+|**Habit**                                       |                  |                
+|----------------------------------------------- | ---------------- |    
+|  **Responsibilities**                          |**Collaborators** |
+| Have a plan for weekly self occurrence         | User, habitEvent |
+| Have title up to 20 characters                 | User             |
+| Have a reason up to 30 characters              | User             |
+
+***
+
+
+|**HabitEvent**                                  |                  |
+| ---------------------------------------------- | ---------------- |
+| **Responsibilities**                           | **Collaborators**|
+| Have an optional comment up to 20 characters   | User             |
+| Have an optional photograph                    | User             |
+| Have an optional location                      | User             |
+| Enable user to share habit event when done as planned| User, Habit|
+
+***
+
+|**HabitList**                                   |                  |
+| ---------------------------------------------- | ---------------- |
+| **Responsibilities**                           | **Collaborators**|
+| Show list of habits  to user                   | User, Habit      |
+| Show visual indicator of how closely a user is following a habit plan                     | User, Habit, habitEvent             |
+
+***
+
+ 
+|**HabitFollow**                                 |                  |
+| ---------------------------------------------- | ---------------- |
+| **Responsibilities**                           | **Collaborators**|
+| Enable user to follow other users' habit       | User, Habit      |
+| Grant or deny follow permission to other users | User, Habit      |
+| Show habits and visual indicator of other users granted to follow                       | User, Habit             |
+
+***
+
+
+|**HabitShare**                                  |                  |
+| ---------------------------------------------- | ---------------- |
+| **Responsibilities**                           | **Collaborators**|
+| Share missed habit events of a user            | User, Habit      |
+| Share a completed habit event when a user wants | User, Habit      |
+
+***
+
+|**User**                                        |                  |
+| ---------------------------------------------- | ---------------- |
+| **Responsibilities**                           | **Collaborators**|
+| Add a habit with title, reason, start date     | Habit            |
+| View, edit, delete Habit                       |  Habit           |
+| View daily habit routine                       | Habit            |
+| View, edit, delete habit events                | Habit, HabitEvent|
+| Follow other users' habit                      | Habit, HabitFollow|
+| Grant/deny follow permissions to other users   |Habit, HabitFollow|
+| View visual indicator of users being followed  |                  |
+| Share a habit even when done as planned        | Habit, HabitEvent, HabitShare|
