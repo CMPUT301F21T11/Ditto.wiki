@@ -55,4 +55,4 @@
 | Follow other users' habit                      | Habit, HabitFollow|
 | Grant/deny follow permissions to other users   |Habit, HabitFollow|
 | View visual indicator of users being followed  |                  |
-| Share a habit even when done as planned        | Habit, HabitEvent, HabitShare|
+| Share a habit event when done as planned        | Habit, HabitEvent, HabitShare|
