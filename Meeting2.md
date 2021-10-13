@@ -1,1 +1,1 @@
-[Meeting2](meeting2.pdf "Meeting 2 pdf ")
+[Meeting2](https://raw.githubusercontent.com/wiki/CMPUT301F21T11/Ditto/meeting2.pdf)
