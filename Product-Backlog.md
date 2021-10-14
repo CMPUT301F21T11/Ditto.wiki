@@ -2,13 +2,25 @@
 | ----------- | ----------------------------------------------------------------------------------------------------------------------- | ------------------------ | ------------------------------- |
 |             | Habits                                                                                                                  |                          |                                 |
 | US 01.01.01 | As a doer, I want to add a habit, giving it a brief title, reason, and date to start. (db -> all take part)             | high+                    | 5                               |
+|             | Task: Set up firestore database                                                                                         |                          |                                 |
+|             | Task: Create habit class with brief title, reason, date to start attributes                                             |                          |                                 |
+|             | Task: Create add habit functionality to take input from user                                                            |                          |                                 |
+|             | Task: Add habit and details (from input user gave) into database                                                        |                          |                                 |
 | US 01.02.01 | As a doer, I want a habit to have a plan for what days of the week it should regularly occur.                           | medium                   | 1                               |
+|             | Task: Update habit class to allow weekly occurrence                                                                     |                          |                                 |
+|             | Task: Update add habity functionality to include user input for weekly occurrence                                       |                          |                                 |
 | US 01.03.01 | As a doer, I want to view a given habit and its details.                                                                | medium                   | 1                               |
+|             | Task: Add functionality to display a habit (activity, fragment, etc.)                                                   |                          |                                 |
 | US 01.04.01 | As a doer, I want to edit the details of a habit of mine.                                                               | medium                   | 2                               |
+|             | Task: Add functionality to edit details of habit (cannot edit title) to take input from user                            |                          |                                 |
+|             | Task: Make sure to update database with edited details, update the frontend habit                                       |                          |                                 |
 | US 01.05.01 | As a doer, I want to delete a habit of mine.                                                                            | low                      | 1                               |
+|             | Task: Add functionality to delete user specific habit from the database                                                 |                          |                                 |
 | US 01.06.01 | As a doer, I want a habit title to be up to 20 characters and habit reason to be up to 30 characters.                   | low                      | 1                               |
 | US 01.07.01 | As a doer, I want to see what habits I need to do today.                                                                | medium                   | 2                               |
+|             | Task: Add functionality to display the habits due today                                                                 |                          |                                 |
 | US 01.08.01 | As a doer, I want to see a list of all my habits.                                                                       | medium                   | 1                               |
+|             | Task: Add a listview that displays all of the user habits                                                               |                          |                                 |
 | US 01.09.01 | As a doer, I want for each habit on the list, a visual indicator to show how closely I am following its plan over time. | low                      | 3-5                             |
 |             |                                                                                                                         |                          |                                 |
 |             | Habit Events                                                                                                            |                          |                                 |
@@ -29,3 +41,7 @@
 |             |                                                                                                                         |                          |                                 |
 |             | Geolocation and Maps                                                                                                    |                          |                                 |
 | US 06.01.01 | As a doer, I want to a habit event to have an optional location to record where it happened.                            | low                      | 2-3                             |
+|             |                                                                                                                         |                          |                                 |
+|             |                                                                                                                         |                          |                                 |
+|             |                                                                                                                         |                          |                                 |
+|             |                                                                                                                         |                          |
