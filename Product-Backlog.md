@@ -12,7 +12,7 @@
 | US 01.02.02 | Task: Update habit class to allow weekly occurrence                                                                     |                          |                                 |
 | US 01.02.03 | Task: Update add habity functionality to include user input for weekly occurrence                                       |                          |                                 |
 |             |                                                                                                                         |                          |                                 |
-| US 01.03.01 | **As a doer, I want to view a given habit and its details.  **                                                              | medium                   | 1                               |
+| US 01.03.01 | **As a doer, I want to view a given habit and its details.**                                                              | medium                   | 1                               |
 | US 01.03.02 | Task: Add functionality to display a habit (activity, fragment, etc.)                                                   |                          |                                 |
 | US 01.03.03 | Task: Set up XML format for the view habit functionality                                                                |                          |                                 |
 |             |                                                                                                                         |                          |                                 |
@@ -21,7 +21,7 @@
 | US 01.04.03 | Task: Make sure to update database with edited details, update the frontend habit                                       |                          |                                 |
 | US 01.04.04 | Task: Set up XML format for the edit habit functionality                                                                |                          |                                 |
 |             |                                                                                                                         |                          |                                 |
-| US 01.05.01 | **As a doer, I want to delete a habit of mine. **                                                                           | low                      | 1                               |
+| US 01.05.01 | **As a doer, I want to delete a habit of mine.**                                                                           | low                      | 1                               |
 | US 01.05.02 | Task: Add functionality to delete user specific habit from the database                                                 |                          |                                 |
 |             |                                                                                                                         |                          |                                 |
 | US 01.06.01 | **As a doer, I want a habit title to be up to 20 characters and habit reason to be up to 30 characters.**                   | low                      | 1                               |
@@ -31,55 +31,55 @@
 | US 01.07.02 | Task: Add functionality to display the habits due today when icon in homepage is clicked                                |                          |                                 |
 | US 01.07.03 | Task: Set up XML format for the display of habits due today                                                             |                          |                                 |
 |             |                                                                                                                         |                          |                                 |
-| US 01.08.01 | **As a doer, I want to see a list of all my habits. **                                                                      | medium                   | 1                               |
+| US 01.08.01 | **As a doer, I want to see a list of all my habits.**                                                                      | medium                   | 1                               |
 | US 01.08.02 | Task: Create a custom list adapter to display habits                                                                    |                          |                                 |
 | US 01.08.03 | Task: Set up XML format for the display of habits                                                                       |                          |                                 |
 | US 01.08.04 | Task: Add a listview that displays all of the user habits                                                               |                          |                                 |
 | US 01.09.01 | **As a doer, I want for each habit on the list, a visual indicator to show how closely I am following its plan over time.** | low                      | 3-5                             |
 | US 01.09.02 | Task: Add visual indicator to every habit on listview                                                                   |                          |                                 |
 |             |                                                                                                                         |                          |                                 |
-|             | **Habit Events  **                                                                                                          |                          |                                 |
+|             | **Habit Events**                                                                                                          |                          |                                 |
 | US 02.01.01 | **As a doer, I want to denote a habit event when I have done a habit as planned. (db)**                                     | medium                   | 3                               |
 | US 02.01.02 | Task: Create functionality to add habit event when icon is clicked from the homepage, and add to database               |                          |                                 |
 | US 02.01.03 | Task: Set up XML format for the adding of habit event                                                                   |                          |                                 |
 |             |                                                                                                                         |                          |                                 |
 | US 02.02.01 | **As a doer, I want a habit event to have an optional comment of up to 20 characters.**                                     | low                      | 1                               |
 |             |                                                                                                                         |                          |                                 |
-| US 02.03.01 | **As a doer, I want a habit event to have an optional photograph to record what happened. **                                | low                      | 3-5                             |
+| US 02.03.01 | **As a doer, I want a habit event to have an optional photograph to record what happened.**                                | low                      | 3-5                             |
 | US 02.03.02 | Task: When user clicks add a photo by asking for permission to use camera and asking for permission to access photos    |                          |                                 |
 | US 02.03.03 | Task: Upload to photo chosen/taken to the view habit functionality                                                      |                          |                                 |
 |             |                                                                                                                         |                          |                                 |
-| US 02.04.01 | **As a doer, I want to view a given habit event and all its available details.        **                                    | medium                   | 1                               |
+| US 02.04.01 | **As a doer, I want to view a given habit event and all its available details.**                                    | medium                   | 1                               |
 | US 02.04.02 | Task: Create functionality to view habit event and details when clicked on                                              |                          |                                 |
 | US 02.04.03 | Task: Set up XML format for the display of habit event details                                                          |                          |                                 |
 |             |                                                                                                                         |                          |                                 |
-| US 02.05.01 | **As a doer, I want to edit the details of a habit event of mine.   **                                                      | medium                   | 2                               |
+| US 02.05.01 | **As a doer, I want to edit the details of a habit event of mine.**                                                      | medium                   | 2                               |
 | US 02.05.02 | Task: Create functionality to edit habit event details (not title) and update database                                  |                          |                                 |
 | US 02.05.03 | Task: Set up XML format for the edit functionality                                                                      |                          |                                 |
 |             |                                                                                                                         |                          |                                 |
-| US 02.06.01 | **As a doer, I want to delete a habit event of mine.  **                                                                    | low                      | 1                               |
+| US 02.06.01 | **As a doer, I want to delete a habit event of mine.**                                                                    | low                      | 1                               |
 | US 02.06.02 | Task: Allow user to delete habit event when clicked on, (inside the view allow user to delete)                          |                          |                                 |
 |             |                                                                                                                         |                          |                                 |
-|             | Profile                                                                                                                 |                          |                                 |
-| US 03.01.01 | **As a doer, I want to be uniquely identifiable in the system.   **                                                         | high                     | 3                               |
+|             | **Profile**                                                                                                                 |                          |                                 |
+| US 03.01.01 | **As a doer, I want to be uniquely identifiable in the system.**                                                         | high                     | 3                               |
 | US 03.01.02 | Task: Allow users to create basic profiles with profile pictures and custom names                                       |                          |                                 |
 |             |                                                                                                                         |                          |                                 |
-|             | Habit Following and Sharing                                                                                             |                          |                                 |
+|             | **Habit Following and Sharing**                                                                                             |                          |                                 |
 | US 05.01.01 | **As a doer, I want to ask another doer to follow all their habits.**                                                       | high                     | 5-8                             |
 | US 05.01.02 | Task: Add database functionality to track all the user's followers                                                      |                          |                                 |
 | US 05.01.03 | Task: Allow the user to send follow requests                                                                            |                          |                                 |
 | US 05.01.04 | Task: Create XML layout                                                                                                 |                          |                                 |
 |             |                                                                                                                         |                          |                                 |
-| US 05.02.01 | **As a doer, I want to grant or deny another doer permission to follow all my habits. **                                    | high                     | 5                               |
+| US 05.02.01 | **As a doer, I want to grant or deny another doer permission to follow all my habits.**                                    | high                     | 5                               |
 | US 05.02.02 | Task: Send follow authentication requests to the user to allow another person to access to their habit list             |                          |                                 |
 | US 05.02.03 | Task: Add database functionality to track all of the user's followers                                                   |                          |                                 |
 | US 05.02.04 | Task: Create XML layout                                                                                                 |                          |                                 |
 |             |                                                                                                                         |                          |                                 |
-| US 05.03.01 | **As a doer, I want to view the habits and visual indicators of the other doers I am granted to follow. **                  | medium                   | 2-3                             |
+| US 05.03.01 | **As a doer, I want to view the habits and visual indicators of the other doers I am granted to follow.**                  | medium                   | 2-3                             |
 | US 05.03.02 | Task: Allow user to view habits and habit events posted by who they follow through their main feed                      |                          |                                 |
 | US 05.03.03 | Note: Following is not two way, you can only view habits/events by those you follow, not those who follow you           |                          |                                 |
 |             |                                                                                                                         |                          |                                 |
-|             | **Geolocation and Maps  **                                                                                                  |                          |                                 |
+|             | **Geolocation and Maps**                                                                                                  |                          |                                 |
 | US 06.01.01 | **As a doer, I want to a habit event to have an optional location to record where it happened.**                            | low                      | 2-3                             |
 | US 06.01.02 | Task: Access the built in location functionality in android studio and record the current location                      |                          |                                 |
 |             |                                                                                                                         |                          |
