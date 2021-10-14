@@ -26,7 +26,7 @@
 |             |                                                                                                                         |                          |                                 |
 | US 01.06.01 | **As a doer, I want a habit title to be up to 20 characters and habit reason to be up to 30 characters.**                   | low                      | 1                               |
 |             |                                                                                                                         |                          |                                 |
-| US 01.07.01 | **As a doer, I want to see what habits I need to do today. **                                                               | medium                   | 2                               |
+| US 01.07.01 | **As a doer, I want to see what habits I need to do today.**                                                               | medium                   | 2                               |
 |             |                                                                                                                         |                          |                                 |
 | US 01.07.02 | Task: Add functionality to display the habits due today when icon in homepage is clicked                                |                          |                                 |
 | US 01.07.03 | Task: Set up XML format for the display of habits due today                                                             |                          |                                 |
