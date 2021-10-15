@@ -71,8 +71,7 @@
 |**DueToday** <<Activity>>                       |                  |
 | ---------------------------------------------- | ---------------- |
 | **Responsibilities**                           | **Collaborators**|
-| Show the list of habits due today              |     User         |
-|                                                |     Habit        |
+| Show the list of habits due today              |     User,  Habit          |
 
 ***
 
