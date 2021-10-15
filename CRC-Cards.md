@@ -52,8 +52,10 @@
 | Share missed habit events of a user            | User, Habit      |
 
 ***
+### Activities ###
+***
 
-|**Login** _(Activity)_                          |                  |
+|**Login**                                       |                  |
 | ---------------------------------------------- | ---------------- |
 | **Responsibilities**                           | **Collaborators**|
 | Show login screen                              |                  |
@@ -61,24 +63,42 @@
 
 ***
 
-|**Register** _(Activity)_                       |                  |
+|**Register**                                    |                  |
 | ---------------------------------------------- | ---------------- |
 | **Responsibilities**                           | **Collaborators**|
 | Register a new user in the system              |     User         |
 
 ***
 
-|**DueToday** _(Activity)_                       |                  |
+|**DueToday**                                    |                  |
 | ---------------------------------------------- | ---------------- |
 | **Responsibilities**                           | **Collaborators**|
 | Show the list of habits due today              |     User,  Habit          |
 
 ***
 
-|**HabitList** _(Activity)_                      |                  |
+|**HabitList**                                   |                  |
 | ---------------------------------------------- | ---------------- |
 | **Responsibilities**                           | **Collaborators**|
 | Show list of habits  to user                   | User, Habit      |
 | Show visual indicator of how closely a user is following a habit plan   | User, Habit, HabitEvent, HabitShare             |
 
 ***
+
+|**Feed**                                        |                  |
+| ---------------------------------------------- | ---------------- |
+| **Responsibilities**                           | **Collaborators**|
+| Show a scrollable list of the HabitEvents of the User and the Users they follow | HabitEvent, HabitShare |
+| Create a new HabitEvent post to share | HabitEvent, HabitShare |
+
+***
+
+
+|**UserProfile**                                 |                  |
+| ---------------------------------------------- | ---------------- |
+| **Responsibilities**                           | **Collaborators**|
+| Show a User's details                          |  User, HabitFollow |
+| Search for other User to follow                |  User, HabitFollow |
+| Allow a User to logout                         |  User              |
+| View pending follow requests                   |  User, HabitFollow |
+| View Users Following and Users the User Follows  |  User, HabitFollow |
