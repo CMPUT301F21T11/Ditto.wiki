@@ -1,3 +1,4 @@
+**NOTE: The product backlog is also in the project board. There are tasks under every story point, this what we used to gauge the relative story point levels. Therefore, the story point levels of the tasks add up to the story point level of the associated story point.**
 | Number      | Stories                                                                                                                 | Risk (low, medium, high) | Story points (1,2,3,5,8,13....) |
 | ----------- | ----------------------------------------------------------------------------------------------------------------------- | ------------------------ | ------------------------------- |
 |             | **Habits**                                                                                                                  |                          |                                 |
