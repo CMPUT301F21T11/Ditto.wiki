@@ -53,7 +53,7 @@
 
 ***
 
-|**Login** <<Activity>>                          |                  |
+|**Login** _(Activity)_                          |                  |
 | ---------------------------------------------- | ---------------- |
 | **Responsibilities**                           | **Collaborators**|
 | Show login screen                              |                  |
@@ -61,21 +61,21 @@
 
 ***
 
-|**Register** <<Activity>>                       |                  |
+|**Register** _(Activity)_                       |                  |
 | ---------------------------------------------- | ---------------- |
 | **Responsibilities**                           | **Collaborators**|
 | Register a new user in the system              |     User         |
 
 ***
 
-|**DueToday** <<Activity>>                       |                  |
+|**DueToday** _(Activity)_                       |                  |
 | ---------------------------------------------- | ---------------- |
 | **Responsibilities**                           | **Collaborators**|
 | Show the list of habits due today              |     User,  Habit          |
 
 ***
 
-|**HabitList** <<Activity>>                      |                  |
+|**HabitList** _(Activity)_                      |                  |
 | ---------------------------------------------- | ---------------- |
 | **Responsibilities**                           | **Collaborators**|
 | Show list of habits  to user                   | User, Habit      |
