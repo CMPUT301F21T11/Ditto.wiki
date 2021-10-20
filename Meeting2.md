@@ -1,0 +1,1 @@
+[Meeting2](https://raw.githubusercontent.com/wiki/CMPUT301F21T11/Ditto/meeting2.pdf)
