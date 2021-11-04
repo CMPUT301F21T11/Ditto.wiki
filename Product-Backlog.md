@@ -1,3 +1,5 @@
+**WE ADDED THE ACCEPTANCE CRITERIA TO ADDRESS THE FEEDBACK FROM PROJECT PART 2 INSIDE OF "Acceptance Criteria" IN THE WIKI**
+
 **NOTE: There are tasks under every story point, this is what we used to gauge the relative story point levels. Therefore, the story point levels of the tasks add up to the story point level of the associated story point. (The product backlog is also in the project board)**
 | Number      | Stories                                                                                                                 | Risk (low, medium, high) | Story points (1,2,3,5,8,13....) |
 | ----------- | ----------------------------------------------------------------------------------------------------------------------- | ------------------------ | ------------------------------- |
