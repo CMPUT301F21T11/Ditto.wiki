@@ -1,5 +1,4 @@
 | Number      | Acceptance Criteria                                                                                                               |  |  |
-| ----------- | --------------------------------------------------------------------------------------------------------------------------------- |  |  |
 |             | Habits                                                                                                                            |  |  |
 | US 01.01.01 | As a doer, I want to add a habit, giving it a brief title, reason, and date to start.                                             |  |  |
 | AC 1        | The doer can click a floating action button on the habits tab that gives them a window to enter the information for a new habit   |  |  |
