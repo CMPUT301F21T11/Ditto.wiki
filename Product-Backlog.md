@@ -4,7 +4,7 @@
 | Number      | Stories                                                                                                                 | Risk (low, medium, high) | Story points (1,2,3,5,8,13....) |
 | ----------- | ----------------------------------------------------------------------------------------------------------------------- | ------------------------ | ------------------------------- |
 |             | **Habits**                                                                                                                  |                          |                                 |
-| US 01.01.01 | **As a doer, I want to add a habit, giving it a brief title, reason, and date to start. (db -> all take part)**             | high+                    | **5**                               |
+| US 01.01.01 | **As a doer, I want to add a habit, giving it a brief title, reason, date to start, and whether it is public or private. (db -> all take part)**             | high+                    | **5**                               |
 | US 01.01.02 | Task: Set up firestore database                                                                                         |                          | 2                               |
 | US 01.01.03 | Task: Create add habit functionality to take input from user                                                            |                          | 1                               |
 | US 01.01.04 | Task: Set up XML format for the add habit functionality                                                                 |                          | 1                               |
@@ -22,7 +22,7 @@
 | US 01.04.03 | Task: Make sure to update database with edited details, update the frontend habit                                       |                          | 1                               |
 | US 01.04.04 | Task: Set up XML format for the edit habit functionality                                                                |                          | 1                               |
 |             |                                                                                                                         |                          |                                 |
-| US 01.05.01 | **As a doer, I want to delete a habit of mine.**                                                                            | low                      | **1**                               |
+| US 01.05.01 | **As a doer, I want to delete a habit of mine, and any corresponding habit events.**                                                                            | low                      | **1**                               |
 | US 01.05.02 | Task: Add functionality to delete user specific habit from the database                                                 |                          | 1                               |
 |             |                                                                                                                         |                          |                                 |
 | US 01.06.01 | **As a doer, I want a habit title to be up to 20 characters and habit reason to be up to 30 characters.**                   | low                      | **1**                               |
@@ -46,7 +46,7 @@
 | US 02.02.01 | **As a doer, I want a habit event to have an optional comment of up to 20 characters.**                                     | low                      | **1**                               |
 |             |                                                                                                                         |                          |                                 |
 | US 02.03.01 | **As a doer, I want a habit event to have an optional photograph to record what happened.**                                 | low                      | **3-5**                             |
-| US 02.03.02 | Task: When user clicks add a photo by asking for permission to use camera and asking for permission to access photos    |                          | 2-3                             |
+| US 02.03.02 | **As a doer, I want the photograph for a habit event to be taken with the camera within the app.**                      |                          | 2-3                             |
 | US 02.03.03 | Task: Upload to photo chosen/taken to the view habit functionality                                                      |                          | 2                               |
 |             |                                                                                                                         |                          |                                 |
 | US 02.04.01 | **As a doer, I want to view a given habit event and all its available details.**                                            | medium                   | **2**                               |
