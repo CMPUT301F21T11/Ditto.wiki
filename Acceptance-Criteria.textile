@@ -1,74 +1,106 @@
 | Number      | Acceptance Criteria                                                                                                               |  |  |
 |             | Habits                                                                                                                            |  |  |
-| US 01.01.01 | As a doer, I want to add a habit, giving it a brief title, reason, and date to start.                                             |  |  |
-| AC 1        | The doer can click a floating action button on the habits tab that gives them a window to enter the information for a new habit   |  |  |
+| US 01.01.01 | As a doer, I want to add a habit, giving it a brief title, reason, and date to start, and whether it is public or private.        |  |  |
+|     AC1     | A button contains + symbol is displayed in MyHabitActivity for the user to add a new habit.                                       |  |  |
+|     AC2     | When the user clicks on the add button, a Dialog shows up to input a title, reason, dates for a new Habit.                        |  |  |
+|     AC3     | The user can set the privacy of each habit on creation to private or public.                                                      |  |  |
+|     AC4     | A new Habit object will be created.                                                                                               |  |  |
+|     AC5     | The input will be sent back to MyHabitActivity and Firestore Database collection "Habit"                                          |  |  |
 |             |                                                                                                                                   |  |  |
 | US 01.02.01 | As a doer, I want a habit to have a plan for what days of the week it should regularly occur.                                     |  |  |
-| AC 1        | When creating a new habit, the doer can select up to seven days of the week for the habit's occurrence from a set of checkboxes   |  |  |
-| AC 2        | When creating a new habit, the doer can decide not to include any days of the week for the habit's occurrence                     |  |  |
+|     AC1     | When creating a new habit, the app will create checkboxes for all weekdays.                                                       |  |  |
+|     AC2     | The user can select up to seven days of the week for the habit's occurrence from a set of checkboxes.                             |  |  |
+|     AC3     | The User can also decide not to include any days of the week for the habit's occurrence                                           |  |  |
 |             |                                                                                                                                   |  |  |
 | US 01.03.01 | As a doer, I want to view a given habit and its details.                                                                          |  |  |
-| AC 1        | The doer can click on any habit in their list of habits to view the details of that habit                                         |  |  |
+|     AC1     | The user can click on any habit in their list of habits to view the details of that habit.                                        |  |  |
+|     AC2     | When clicking on view habit, another activity is started.                                                                         |  |  |
+|     AC3     | The user can view the progress made, the days of the week the habit should regularly occur, and the reason they already chose.    |  |  |
+|     AC4     | If the user decided to edit the days and/or the reason for that habit, it would be updated in the database and the listview.      |  |  |
+|     AC5     | The User can go back to MyHabitActivity without making any changes.                                                               |  |  | 
 |             |                                                                                                                                   |  |  |
 | US 01.04.01 | As a doer, I want to edit the details of a habit of mine.                                                                         |  |  |
-| AC 1        | When viewing a habit, the doer can click the edit button which allows them to modify details of an existing habit                 |  |  |
-| AC 2        | When editing a habit, the doer cannot change the name of the habit                                                                |  |  |
+|     AC1     | When viewing a habit, the user also has the option to modify the details of that habit by clicking on the edit button.            |  |  |
+|     AC2     | When editing a habit, the doer cannot change the name of the habit.                                                               |  |  |
+|     AC3     | After making any changes, the habit will be updated in the database and the listview.                                             |  |  |  
 |             |                                                                                                                                   |  |  |
-| US 01.05.01 | As a doer, I want to delete a habit of mine.                                                                                      |  |  |
-| AC 1        | The doer can swipe left on any habit in their habit list to delete it                                                             |  |  |
+| US 01.05.01 | As a doer, I want to delete a habit of mine and any corresponding habit events.                                                   |  |  |
+|     AC1     | The user can swipe left on any habit in their habit list to delete it.                                                            |  |  |
+|     AC2     | When a habit is deleted, all its events are gonna be deleted too.                                                                 |  |  |
+|     AC3     | The deleted habit and its events will also be removed from the database.                                                          |  |  |
+|     AC4     | The user doesn't have any option to restore deleted habits.                                                                       |  |  | 
 |             |                                                                                                                                   |  |  |
 | US 01.06.01 | As a doer, I want a habit title to be up to 20 characters and habit reason to be up to 30 characters.                             |  |  |
-| AC 1        | When creating a new habit, the doer can enter a title up to 20 characters, and a reason up to 30 characters                       |  |  |
-| AC 2        | When editing a pre-existing habit, the doer can modify the habit reason with a new reason up to 30 characters                     |  |  |
+|     AC1     | When creating a new habit, the doer can enter a title up to 20 characters, and a reason up to 30 characters                       |  |  |
+|     AC2     | When editing a pre-existing habit, the doer can modify the habit reason with a new reason up to 30 characters                     |  |  |
 |             |                                                                                                                                   |  |  |
 | US 01.07.01 | As a doer, I want to see what habits I need to do today.                                                                          |  |  |
-| AC 1        | The doer can navigate to the "due today" tab through the bottom navigation bar which displays all their habits that are due today |  |  |
+|     AC1     | The doer can navigate to the "due today" tab through the bottom navigation bar which displays all their habits that are due today.|  |  |
+|     AC2     | If the user has no habits due today, this page will be empty.                                                                     |  |  |
+|     AC3     | The user can click on the back button to go back to the main activity.                                                            |  |  |
 |             |                                                                                                                                   |  |  |
 | US 01.08.01 | As a doer, I want to see a list of all my habits.                                                                                 |  |  |
-| AC 1        | The doer can navigate to the "my habits" tab through the bottom navigation bar which displays all of their habits in a list       |  |  |
+|     AC1     | The doer can navigate to the "my habits" tab through the bottom navigation bar which displays all of their habits in a list.      |  |  |
+|     AC2     | If the user has no habits, this page will be empty.                                                                               |  |  |
+|     AC3     | This page has an add button for adding new habits to the list.                                                                    |  |  |
 |             |                                                                                                                                   |  |  |
+| US 01.08.02 | As a doer, I want to manually reorder habits on my list of habits.                                                                |  |  |
+|     AC1     | The User can drag and drop their habits to reorder them in the list.                                                              |  |  |
+|     AC2     | This modification will be saved so that next time the user clicks on my habits the habits will be listed in the new order.        |  |  |                                                                     |             |                                                                                                                                   |  |  |
 | US 01.09.01 | As a doer, I want for each habit on the list, a visual indicator to show how closely I am following its plan over time.           |  |  |
-| AC 1        | When the doer closely follows their selected daily occurrences, display a smiley face on the list with the habit                  |  |  |
-| AC 2        | When the doer follows most of their selected daily occurrences, display a neutral face on the list with the habit                 |  |  |
-| AC 3        | When the doer does not follow most of their selected daily occurrences, display a sad face on the list with the habit             |  |  |
-| AC 4        | If the doer has no days selected, no indicator is displayed                                                                       |  |  |
+|     AC1     | When the doer closely follows their selected daily occurrences, display a smiley face on the list with the habit                  |  |  |
+|     AC2     | When the doer follows most of their selected daily occurrences, display a neutral face on the list with the habit                 |  |  |
+|     AC3     | When the doer does not follow most of their selected daily occurrences, display a sad face on the list with the habit             |  |  |
+|     AC4     | If the doer has no days selected, no indicator is displayed                                                                       |  |  |
 |             |                                                                                                                                   |  |  |
 | US 02.01.01 | As a doer, I want to denote a habit event when I have done a habit as planned.                                                    |  |  |
-| AC 1        | The doer can click a floating action button on the home tab that gives them a window to enter the information about a habit event |  |  |
-| AC 2        | In the habit event window the doer specifies a corresponding habit to attach the habit event to                                   |  |  |
+|     AC1     | The doer can click a floating action button on the home tab that gives them a window to enter the information about a habit event |  |  |
+|     AC2     | In the habit event window the doer specifies a corresponding habit to attach the habit event to                                   |  |  |
 |             |                                                                                                                                   |  |  |
 | US 02.02.01 | As a doer, I want a habit event to have an optional comment of up to 20 characters.                                               |  |  |
-| AC 1        | In the habit event window the doer can add a 20 character comment to the habit event                                              |  |  |
+|     AC1     | In the habit event window the doer can add a 20 character comment to the habit event.                                             |  |  |
+|     AC2     | Have the comment be optional, if the user didn't add a comment this field would be empty.                                         |  |  |       
 |             |                                                                                                                                   |  |  |
 | US 02.03.01 | As a doer, I want a habit event to have an optional photograph to record what happened.                                           |  |  |
-| AC 1        | In the habit event window the doer can click add photograph to take a picture and add it to the habit event                       |  |  |
+|     AC1     | In the habit event window the doer can click add photograph to take a picture and add it to the habit event                       |  |  |
+|     AC2     | The picture is optional and it will be saved to the database.                                                                     |  |  |
 |             |                                                                                                                                   |  |  |
 | US 02.04.01 | As a doer, I want to view a given habit event and all its available details.                                                      |  |  |
-| AC 1        | The doer can click on a habit event on the home page to view all the details about it                                             |  |  |
+|     AC1     | The doer can click on a habit event on the home page to view all the details about it                                             |  |  |
+|     AC2     | When viewing an event, the habit name and the comment field will be displayed.                                                    |  |  |
 |             |                                                                                                                                   |  |  |
 | US 02.05.01 | As a doer, I want to edit the details of a habit event of mine.                                                                   |  |  |
-| AC 1        | When viewing a habit event, the doer can click the edit button with allows them to modify details of an existing habit event      |  |  |
-| AC 2        | When editing a habit event, the doer cannot change the habit it is attached to                                                    |  |  |
+|     AC1     | When viewing a habit event, the doer can click the edit button with allows them to modify details of an existing habit event.     |  |  |
+|     AC2     | When editing a habit event, the doer cannot change the habit it is attached to.                                                   |  |  |
+|     AC3     | The user can decide not to make any changes and go back to the home page.                                                         |  |  |
+|     AC4     | When a change is made, the updated data will be saved to the database.                                                            |  |  |
 |             |                                                                                                                                   |  |  |
 | US 02.06.01 | As a doer, I want to delete a habit event of mine.                                                                                |  |  |
-| AC 1        | The doer can swipe left on any habit event of theirs in the home list to delete it                                                |  |  |
-| AC 2        | The doer cannot delete any habit event that does not belong to them                                                               |  |  |
+|     AC1     | The doer can swipe left on any habit event of theirs in the home list to delete it.                                               |  |  |
+|     AC2     | The doer cannot delete any habit event that does not belong to them.                                                              |  |  |
+|     AC3     | When a habit event is deleted, it will be removed from the database.                                                              |  |  |
+|     AC4     | The user doesn't have any option to restore deleted events.                                                                       |  |  | 
 |             |                                                                                                                                   |  |  |
 | US 03.01.01 | As a doer, I want to be uniquely identifiable in the system.                                                                      |  |  |
-| AC 1        | On opening the app, the doer can register a new account                                                                           |  |  |
-| AC 2        | On opening the app, the doer can login to a pre-existing account                                                                  |  |  |
+|    AC1      | On opening the app, the doer can register a new account.                                                                          |  |  |
+|    AC2      | On creating an account, the user must choose a unique username, a minimum of 8 characters password, and their age.                |  |  |
+|    AC3      | The user needs to re-enter the password, and it must match with the first one, otherwise they would get an error.                 |  |  |                                                        |    AC4      | If the user left any of the fields empty, they would also get an error.                                                           |  |  |
+|    AC5      | Once the user entered a valid input and clicked on register, a user object will be created and added to the database.             |  |  |
+|    AC5      | On opening the app, the doer can login to a pre-existing account.                                                                 |  |  |
+|    AC6      | The user must enter an existing username with its password to be able to login. Otherwise, they would get an error.               |  |  |
 |             |                                                                                                                                   |  |  |
 | US 05.01.01 | As a doer, I want to ask another doer to follow all their habits.                                                                 |  |  |
-| AC 1        | The doer can search for any existing user and send them a follow request                                                          |  |  |
+|    AC1      | The doer can search for any existing user and send them a follow request.                                                         |  |  |
 |             |                                                                                                                                   |  |  |
 | US 05.02.01 | As a doer, I want to grant or deny another doer permission to follow all my habits.                                               |  |  |
-| AC 1        | On the profile tab, the doer can click on "pending follow requests" to view their pending follow requests                         |  |  |
-| AC 2        | In pending follow requests, the doer can accept a pending follow request to grant habit viewing access to another doer            |  |  |
-| AC 3        | In pending follow requests, the doer can decline a pending follow request to deny habit view access to another doer               |  |  |
+|    AC1      | On the profile tab, the doer can click on "pending follow requests" to view their pending follow requests.                        |  |  |
+|    AC2      | In pending follow requests, the doer can accept a pending follow request to grant habit viewing access to another doer.           |  |  |
+|    AC3      | In pending follow requests, the doer can decline a pending follow request to deny habit view access to another doer.              |  |  |
 |             |                                                                                                                                   |  |  |
 | US 05.03.01 | As a doer, I want to view the habits and visual indicators of the other doers I am granted to follow.                             |  |  |
-| AC 1        | On following another doer, the doer can see any habit events by doers they follow in their main tab                               |  |  |
-| AC 2        | On following another doer, the doer can view habits in another doer's profile                                                     |  |  |
+|    AC1      | On following another doer, the doer can see any habit events by doers they follow in their main tab.                              |  |  |
+|    AC2      | On following another doer, the doer can view habits in another doer's profile.                                                    |  |  |
 |             |                                                                                                                                   |  |  |
 | US 06.01.01 | As a doer, I want to a habit event to have an optional location to record where it happened.                                      |  |  |
-| AC 1        | On creating a habit event, the doer can click "add location" which will prompt them to enter a location                           |  |
+|    AC1      | On creating a habit event, the doer can click "add location" which will prompt them to enter a location.                          |  |  |
+|    AC2      | The location will be added to the database and cannot be changed later.                                                           |  |  |
