@@ -84,7 +84,8 @@
 | US 03.01.01 | As a doer, I want to be uniquely identifiable in the system.                                                                      |  |  |
 |    AC1      | On opening the app, the doer can register a new account.                                                                          |  |  |
 |    AC2      | On creating an account, the user must choose a unique username, a minimum of 8 characters password, and their age.                |  |  |
-|    AC3      | The user needs to re-enter the password, and it must match with the first one, otherwise they would get an error.                 |  |  |                                                        |    AC4      | If the user left any of the fields empty, they would also get an error.                                                           |  |  |
+|    AC3      | The user needs to re-enter the password, and it must match with the first one, otherwise they would get an error.                 |  |  |
+|    AC4      | If the user left any of the fields empty, they would also get an error.                                                           |  |  |
 |    AC5      | Once the user entered a valid input and clicked on register, a user object will be created and added to the database.             |  |  |
 |    AC5      | On opening the app, the doer can login to a pre-existing account.                                                                 |  |  |
 |    AC6      | The user must enter an existing username with its password to be able to login. Otherwise, they would get an error.               |  |  |
