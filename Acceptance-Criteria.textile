@@ -17,7 +17,7 @@
 |     AC2     | When clicking on view habit, another activity is started.                                                                         |  |  |
 |     AC3     | The user can view the progress made, the days of the week the habit should regularly occur, and the reason they already chose.    |  |  |
 |     AC4     | If the user decided to edit the days and/or the reason for that habit, it would be updated in the database and the listview.      |  |  |
-|     AC5     | The User can go back to MyHabitActivity without making any changes.                                                               |  |  | 
+|     AC5     | The User can go back to MyHabitActivity without making any changes.                                                               |  |  |
 |             |                                                                                                                                   |  |  |
 | US 01.04.01 | As a doer, I want to edit the details of a habit of mine.                                                                         |  |  |
 |     AC1     | When viewing a habit, the user also has the option to modify the details of that habit by clicking on the edit button.            |  |  |
@@ -46,7 +46,8 @@
 |             |                                                                                                                                   |  |  |
 | US 01.08.02 | As a doer, I want to manually reorder habits on my list of habits.                                                                |  |  |
 |     AC1     | The User can drag and drop their habits to reorder them in the list.                                                              |  |  |
-|     AC2     | This modification will be saved so that next time the user clicks on my habits the habits will be listed in the new order.        |  |  |                                                                     |             |                                                                                                                                   |  |  |
+|     AC2     | This modification will be saved so that next time the user clicks on my habits the habits will be listed in the new order.        |  |  |
+|             |                                                                                                                                   |  |  |
 | US 01.09.01 | As a doer, I want for each habit on the list, a visual indicator to show how closely I am following its plan over time.           |  |  |
 |     AC1     | When the doer closely follows their selected daily occurrences, display a smiley face on the list with the habit                  |  |  |
 |     AC2     | When the doer follows most of their selected daily occurrences, display a neutral face on the list with the habit                 |  |  |
@@ -59,7 +60,7 @@
 |             |                                                                                                                                   |  |  |
 | US 02.02.01 | As a doer, I want a habit event to have an optional comment of up to 20 characters.                                               |  |  |
 |     AC1     | In the habit event window the doer can add a 20 character comment to the habit event.                                             |  |  |
-|     AC2     | Have the comment be optional, if the user didn't add a comment this field would be empty.                                         |  |  |       
+|     AC2     | Have the comment be optional, if the user didn't add a comment this field would be empty.                                         |  |  |
 |             |                                                                                                                                   |  |  |
 | US 02.03.01 | As a doer, I want a habit event to have an optional photograph to record what happened.                                           |  |  |
 |     AC1     | In the habit event window the doer can click add photograph to take a picture and add it to the habit event                       |  |  |
