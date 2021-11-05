@@ -23,7 +23,7 @@
 |     AC1     | When viewing a habit, the user also has the option to modify the details of that habit by clicking on the edit button.            |  |  |
 |     AC2     | When editing a habit, the doer cannot change the name of the habit.                                                               |  |  |
 |     AC3     | After making any changes, the habit will be updated in the database and the listview.                                             |  |  |  
-|             |                                                                                                                                   |  |  |
+|             |                                                                                                                                   |  |  |                                                                                                                                       
 | US 01.05.01 | As a doer, I want to delete a habit of mine and any corresponding habit events.                                                   |  |  |
 |     AC1     | The user can swipe left on any habit in their habit list to delete it.                                                            |  |  |
 |     AC2     | When a habit is deleted, all its events are gonna be deleted too.                                                                 |  |  |
