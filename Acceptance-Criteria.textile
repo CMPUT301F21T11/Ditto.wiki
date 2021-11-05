@@ -79,7 +79,7 @@
 |     AC1     | The doer can swipe left on any habit event of theirs in the home list to delete it.                                               |  |  |
 |     AC2     | The doer cannot delete any habit event that does not belong to them.                                                              |  |  |
 |     AC3     | When a habit event is deleted, it will be removed from the database.                                                              |  |  |
-|     AC4     | The user doesn't have any option to restore deleted events.                                                                       |  |  | 
+|     AC4     | The user doesn't have any option to restore deleted events.                                                                       |  |  |
 |             |                                                                                                                                   |  |  |
 | US 03.01.01 | As a doer, I want to be uniquely identifiable in the system.                                                                      |  |  |
 |    AC1      | On opening the app, the doer can register a new account.                                                                          |  |  |
