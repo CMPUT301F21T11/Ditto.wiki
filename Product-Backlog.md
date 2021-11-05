@@ -46,7 +46,7 @@
 | US 02.02.01 | **As a doer, I want a habit event to have an optional comment of up to 20 characters.**                                     | low                      | **1**                               |
 |             |                                                                                                                         |                          |                                 |
 | US 02.03.01 | **As a doer, I want a habit event to have an optional photograph to record what happened.**                                 | low                      | **3-5**                             |
-| US 02.03.02 | **As a doer, I want the photograph for a habit event to be taken with the camera within the app.**                      |                          | 2-3                             |
+| US 02.03.02 | **As a doer, I want the photograph for a habit event to be taken with the camera within the app.**                      |  medium                          | 2-3                             |
 | US 02.03.03 | Task: Upload to photo chosen/taken to the view habit functionality                                                      |                          | 2                               |
 |             |                                                                                                                         |                          |                                 |
 | US 02.04.01 | **As a doer, I want to view a given habit event and all its available details.**                                            | medium                   | **2**                               |
