@@ -28,7 +28,7 @@
 |     AC1     | The user can swipe left on any habit in their habit list to delete it.                                                            |  |  |
 |     AC2     | When a habit is deleted, all its events are gonna be deleted too.                                                                 |  |  |
 |     AC3     | The deleted habit and its events will also be removed from the database.                                                          |  |  |
-|     AC4     | The user doesn't have any option to restore deleted habits.                                                                       |  |  | 
+|     AC4     | The user doesn't have any option to restore deleted habits.                                                                       |  |  |
 |             |                                                                                                                                   |  |  |
 | US 01.06.01 | As a doer, I want a habit title to be up to 20 characters and habit reason to be up to 30 characters.                             |  |  |
 |     AC1     | When creating a new habit, the doer can enter a title up to 20 characters, and a reason up to 30 characters                       |  |  |
